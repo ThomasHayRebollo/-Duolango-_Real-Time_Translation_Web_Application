@@ -1,0 +1,13 @@
+canvas{
+  border-radius: 20px;
+}
+h2{
+font-family: "calibri";
+  width:100%;
+  font-size: 24px;
+}
+
+*{
+  margin: 0;
+  font-size: 20px;
+}
